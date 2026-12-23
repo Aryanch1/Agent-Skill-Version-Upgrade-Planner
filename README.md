@@ -1,0 +1,17 @@
+# Agent Skill Version Upgrade Planner
+
+Author: Aryanmouli Cherupalli
+
+Plans upgrading an installed agent skill to a new version without breaking triggers, outputs, or saved user habits.
+
+## What this skill does
+
+Plans upgrading an installed agent skill to a new version without breaking triggers, outputs, or saved user habits.
+
+## How to use it
+
+Install this skill in your skills library and trigger it by name, or with `/agent-skill-version-upgrade-planner`. Ask `/agent-skill-version-upgrade-planner help` to hear what it does without running it. It works from details you supply and shows its working from those details.
+
+## License
+
+See LICENSE.txt. This skill is sold for the buyer personal use only and may not be redistributed.
